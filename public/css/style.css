@@ -1,0 +1,143 @@
+/* ---- RESET SIMPLE ---- */
+body, h1, h2, p, a {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* RESET GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden; /* Empêche le scroll horizontal */
+}
+
+/* ---- BODY ---- */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #0b0b0b; /* noir profond */
+  color: #e0e0e0; /* gris clair lisible */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ---- HEADER ---- */
+header {
+  background: linear-gradient(90deg, #8a2be2, #b30000); /* violet sombre → rouge */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  width: 100%;
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.6);
+}
+
+/* ---- NAVBAR ---- */
+.navbar {
+  display: flex;
+  justify-content: center; /* centrer les boutons */
+  gap: 15px;
+  background-color: #1a1a1a; /* fond sombre */
+  padding: 10px 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.6);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+h1 {
+  font-size: 100%;
+}
+
+/* ---- BOUTONS DE NAVIGATION ---- */
+.nav-btn {
+  background: linear-gradient(90deg, #8a2be2, #b30000); /* violet sombre → rouge */
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  font-size: x-large;
+}
+
+.nav-btn:hover {
+  background: linear-gradient(90deg, #b30000, #8a2be2);
+  box-shadow: 0 0 10px rgba(138, 43, 226, 0.6), 0 0 15px rgba(179, 0, 0, 0.6);
+}
+
+/* ---- HEADER H1 ---- */
+header h1 {
+  text-align: center;
+  margin: 20px 0;
+  color: #ff4d4d; /* rouge */
+  text-shadow: 0 0 8px rgba(255, 0, 0, 0.7);
+}
+
+/* ---- CARDS ---- */
+.card-list {
+  display: flex;
+  gap: 30px;
+  margin-top: 60px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: #1a1a1d; /* noir adouci */
+  border-radius: 14px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.6);
+  width: 280px;
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 8px 16px rgba(179, 0, 0, 0.5); /* lueur rouge sombre */
+}
+
+.card h2 {
+  margin-bottom: 20px;
+  color: #e63946; /* rouge vif */
+  font-size: 1.4rem;
+  text-shadow: 0 0 8px rgba(179, 0, 0, 0.6);
+}
+
+.card-img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 0 6px rgba(179, 0, 0, 0.6));
+}
+
+/* ---- LINKS ---- */
+.links a {
+  display: block;
+  margin: 12px 0;
+  padding: 12px;
+  background: linear-gradient(90deg, #8a2be2, #b30000); /* violet sombre → rouge */
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.links a:hover {
+  background: linear-gradient(90deg, #b30000, #8a2be2);
+  box-shadow: 0 0 10px rgba(138, 43, 226, 0.6), 0 0 15px rgba(179, 0, 0, 0.6);
+}
